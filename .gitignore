@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Private source data
+data/input/
+
+# Pipeline outputs
+logs/
+outputs/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
